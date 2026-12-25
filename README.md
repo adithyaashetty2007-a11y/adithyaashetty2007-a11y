@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20&text=Adithya%20A%20Shetty&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=CSE%20Student%20%7C%20Full-Stack%20Developer%20%7C%20AI%20%26%20Computer%20Vision&descSize=16&descAlignY=54&descColor=93c5fd" alt="Adithya A Shetty banner"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&repeat=true&width=750&height=42&lines=CSE+Student+%40+SJEC%2C+Mangaluru;Full-Stack+Developer+%7C+Problem+Solver;Exploring+AI%2C+ML+%26+Computer+Vision;Building+Practical+Solutions+with+Code)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&repeat=true&width=750&height=42&lines=IDEASPARK+2026+Winner+%40+SJEC+(Team+MORTAL);CSE+Student+%40+SJEC%2C+Mangaluru;Full-Stack+Developer+%7C+Problem+Solver;Exploring+AI%2C+ML+%26+Computer+Vision)](https://git.io/typing-svg)
 
 <br/>
 
@@ -22,22 +22,28 @@
 
 ---
 
-## Highlights & Journey
+## Achievements & Highlights
 
 <div align="center">
 
 <table>
 <tr>
-<td align="center" width="210">
+<td align="center" width="260">
+<img src="https://img.shields.io/badge/🏆_IDEASPARK_2026-Winner-F59E0B?style=for-the-badge" alt="IDEASPARK 2026 Winner"/><br/>
+<sub><b>Team MORTAL · SJEC Mangaluru</b></sub>
+</td>
+<td align="center" width="260">
 <img src="https://img.shields.io/badge/🎓_Education-SJEC_Mangaluru-2563EB?style=for-the-badge" alt="SJEC Mangaluru"/><br/>
 <sub><b>B.E. CSE · 2025 – Present</b></sub>
 </td>
-<td align="center" width="210">
+</tr>
+<tr>
+<td align="center" width="260">
 <img src="https://img.shields.io/badge/💼_Internship-InAmigos-2F8D46?style=for-the-badge" alt="InAmigos"/><br/>
 <sub><b>Web Dev Intern · Completed</b></sub>
 </td>
-<td align="center" width="210">
-<img src="https://img.shields.io/badge/🏆_Hackathons-SIH_%26_ORBIT_'26-7C3AED?style=for-the-badge" alt="Hackathons"/><br/>
+<td align="center" width="260">
+<img src="https://img.shields.io/badge/🚀_Hackathons-SIH_%26_ORBIT_'26-7C3AED?style=for-the-badge" alt="Hackathons"/><br/>
 <sub><b>Team Builder · Hands-on Systems</b></sub>
 </td>
 </tr>
