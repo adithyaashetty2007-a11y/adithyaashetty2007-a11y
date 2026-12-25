@@ -74,19 +74,23 @@
 
 <table>
 <tr>
-<td align="center" width="110"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=cpp,python,js,ts&theme=dark" alt="C++, Python, JavaScript, TypeScript"/></td>
+<td align="center" width="130"><b>Core Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=c,cpp,java,python&theme=dark" alt="C, C++, Java, Python"/></td>
 </tr>
 <tr>
-<td align="center"><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" alt="HTML, CSS, React, Vite"/></td>
+<td align="center"><b>Core Web</b></td>
+<td><img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="HTML, CSS"/></td>
 </tr>
 <tr>
-<td align="center"><b>Backend</b></td>
-<td><img src="https://skillicons.dev/icons?i=fastapi,nodejs&theme=dark" alt="FastAPI, Node.js"/></td>
+<td align="center"><b>Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code"/></td>
 </tr>
 <tr>
-<td align="center"><b>AI / CV</b></td>
+<td align="center"><b>Project Stack<sup>*</sup></b></td>
+<td><img src="https://skillicons.dev/icons?i=react,js,ts,vite,fastapi,nodejs&theme=dark" alt="React, JavaScript, TypeScript, Vite, FastAPI, Node.js"/></td>
+</tr>
+<tr>
+<td align="center"><b>AI / CV<sup>*</sup></b></td>
 <td>
 <img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark" alt="PyTorch, OpenCV"/>
 &nbsp;<img src="https://img.shields.io/badge/YOLOv8-4285F4?style=flat-square&logo=yolo&logoColor=white" alt="YOLOv8"/>
@@ -94,10 +98,8 @@
 <img src="https://img.shields.io/badge/SIFT%20%26%20RANSAC-009688?style=flat-square" alt="SIFT and RANSAC"/>
 </td>
 </tr>
-<tr>
-<td align="center"><b>Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" alt="Git, GitHub, VS Code, Linux"/></td>
-</tr>
 </table>
+
+<sub><i><sup>*</sup> Used while building projects with AI-assisted workflows rather than hand-written from scratch.</i></sub>
 
 </div>
