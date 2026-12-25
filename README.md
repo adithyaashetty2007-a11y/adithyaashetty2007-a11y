@@ -10,10 +10,6 @@
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 &nbsp;
-<a href="https://adithyaashetty2007-a11y.github.io/adithya-portfolio/">
-  <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
-&nbsp;
 <a href="https://github.com/adithyaashetty2007-a11y">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
@@ -55,11 +51,10 @@
 
 <div align="center">
 
-<a href="https://adithyaashetty2007-a11y.github.io/adithya-portfolio/"><img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Live-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f172a" alt="Portfolio Live"/></a>
 <a href="https://github.com/adithyaashetty2007-a11y/image_orig"><img src="https://img.shields.io/badge/🛡️_ProofAnchor-View_Code-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="ProofAnchor"/></a>
 <a href="https://github.com/adithyaashetty2007-a11y/new-gramrozgar"><img src="https://img.shields.io/badge/🌾_GramRozgar-View_Code-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="GramRozgar"/></a>
-<br/>
 <a href="https://github.com/adithyaashetty2007-a11y/college-agent"><img src="https://img.shields.io/badge/🎓_College_Agent-View_Code-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="College Agent"/></a>
+<br/>
 <a href="https://github.com/adithyaashetty2007-a11y/LibraryManagementSystem"><img src="https://img.shields.io/badge/📚_Library_System-View_Code-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="Library Management System"/></a>
 <a href="https://github.com/adithyaashetty2007-a11y/Trace-nexora"><img src="https://img.shields.io/badge/🪐_Trace_Nexora-View_Code-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="Trace Nexora"/></a>
 
