@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20&text=Adithya%20A%20Shetty&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=CSE%20Student%20%7C%20Full-Stack%20Developer%20%7C%20AI%20%26%20Computer%20Vision&descSize=16&descAlignY=54&descColor=93c5fd" alt="Adithya A Shetty banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0f172a,45:312e81,100:0891b2&text=Adithya%20A%20Shetty&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=37&desc=CSE%20Student%20%7C%20IDEASPARK%202026%20Winner%20%7C%20Builder&descSize=17&descAlignY=56&descColor=bae6fd" alt="Adithya A Shetty banner"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&repeat=true&width=750&height=42&lines=IDEASPARK+2026+Winner+%40+SJEC+(Team+MORTAL);CSE+Student+%40+SJEC%2C+Mangaluru;Full-Stack+Developer+%7C+Problem+Solver;Exploring+AI%2C+ML+%26+Computer+Vision)](https://git.io/typing-svg)
 
