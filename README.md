@@ -71,7 +71,7 @@
 
 <div align="center">
 
-<a href="https://adithyaashetty2007-a11y.github.io/portfolio/"><img src="https://img.shields.io/badge/🏝️_3D_Portfolio-Visit_Live-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f172a" alt="3D Portfolio Live"/></a>
+<a href="https://adithyaashetty2007-a11y.github.io/portfolio/"><img src="https://img.shields.io/badge/🎄_3D_Portfolio-Visit_Live-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f172a" alt="3D Portfolio Live"/></a>
 <a href="https://github.com/adithyaashetty2007-a11y/image_orig"><img src="https://img.shields.io/badge/🛡️_ProofAnchor-In_Progress-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="ProofAnchor"/></a>
 <a href="https://github.com/adithyaashetty2007-a11y/new-gramrozgar"><img src="https://img.shields.io/badge/🌾_GramRozgar-View_Code-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="GramRozgar"/></a>
 <br/>
