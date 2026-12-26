@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="https://adithyaashetty2007-a11y.github.io/portfolio/">
+<a href="https://adithyaashetty2007-a11y.github.io/portfolio/">3D Portfolio</a>
   <img src="https://img.shields.io/badge/3D_Portfolio-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=0b0f14" alt="3D Portfolio"/>
 </a>
 &nbsp;
