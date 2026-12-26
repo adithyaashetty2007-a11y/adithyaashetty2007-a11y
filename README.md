@@ -1,11 +1,15 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0f172a,45:312e81,100:0891b2&text=Adithya%20A%20Shetty&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=37&desc=CSE%20Student%20%7C%20IDEASPARK%202026%20Winner%20%7C%20Builder&descSize=17&descAlignY=56&descColor=bae6fd" alt="Adithya A Shetty banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0f172a,45:312e81,100:0891b2&text=Adithya%20A%20Shetty&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=37&desc=CSE%20Undergrad%20'29%20%7C%20GDG%20SJEC%20Tech%20Team%20%7C%20IDEASPARK%20'26%20Winner&descSize=16&descAlignY=56&descColor=bae6fd" alt="Adithya A Shetty banner"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&repeat=true&width=750&height=42&lines=IDEASPARK+2026+Winner+%40+SJEC+(Team+MORTAL);CSE+Student+%40+SJEC%2C+Mangaluru;Full-Stack+Developer+%7C+Problem+Solver;Exploring+AI%2C+ML+%26+Computer+Vision)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&repeat=true&width=760&height=42&lines=GDG+on+Campus+SJEC+%E2%80%94+Technical+Team;IDEASPARK+2026+Winner+%40+SJEC+(Team+MORTAL);CSE+Undergrad+'29+%7C+Nucleus+SJEC+Member;Intermediate+Builder+%7C+Using+AI+Properly)](https://git.io/typing-svg)
 
 <br/>
 
+<a href="https://adithyaashetty2007-a11y.github.io/adithya-portfolio/">
+  <img src="https://img.shields.io/badge/3D_Portfolio-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=0b0f14" alt="3D Portfolio"/>
+</a>
+&nbsp;
 <a href="https://www.linkedin.com/in/adithya-a-shetty-421097382">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
@@ -30,11 +34,21 @@
 <tr>
 <td align="center" width="260">
 <img src="https://img.shields.io/badge/🏆_IDEASPARK_2026-Winner-F59E0B?style=for-the-badge" alt="IDEASPARK 2026 Winner"/><br/>
-<sub><b>Team MORTAL · SJEC Mangaluru</b></sub>
+<sub><b>Team MORTAL · ₹8,000 Win · SJEC</b></sub>
 </td>
 <td align="center" width="260">
+<img src="https://img.shields.io/badge/GDG_on_Campus_SJEC-Tech_Team-4285F4?style=for-the-badge" alt="GDG on Campus SJEC Tech Team"/><br/>
+<sub><b>Technical Team · 2026</b></sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="260">
 <img src="https://img.shields.io/badge/🎓_Education-SJEC_Mangaluru-2563EB?style=for-the-badge" alt="SJEC Mangaluru"/><br/>
-<sub><b>B.E. CSE · 2025 – Present</b></sub>
+<sub><b>B.E. CSE · 2025 – 2029 (Sem III)</b></sub>
+</td>
+<td align="center" width="260">
+<img src="https://img.shields.io/badge/🌐_Community-Nucleus_SJEC-7C3AED?style=for-the-badge" alt="Nucleus SJEC"/><br/>
+<sub><b>Active Member · ORBIT '26</b></sub>
 </td>
 </tr>
 <tr>
@@ -43,8 +57,8 @@
 <sub><b>Web Dev Intern · Completed</b></sub>
 </td>
 <td align="center" width="260">
-<img src="https://img.shields.io/badge/🚀_Hackathons-SIH_%26_ORBIT_'26-7C3AED?style=for-the-badge" alt="Hackathons"/><br/>
-<sub><b>Team Builder · Hands-on Systems</b></sub>
+<img src="https://img.shields.io/badge/🚀_Hackathons-Campus_AI_%26_SIH-EA580C?style=for-the-badge" alt="Hackathons"/><br/>
+<sub><b>PROMPT OPS-2K26 · 36-Hr Vibeathon</b></sub>
 </td>
 </tr>
 </table>
@@ -57,10 +71,11 @@
 
 <div align="center">
 
-<a href="https://github.com/adithyaashetty2007-a11y/image_orig"><img src="https://img.shields.io/badge/🛡️_ProofAnchor-View_Code-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="ProofAnchor"/></a>
+<a href="https://adithyaashetty2007-a11y.github.io/adithya-portfolio/"><img src="https://img.shields.io/badge/🏝️_3D_Portfolio-Visit_Live-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f172a" alt="3D Portfolio Live"/></a>
+<a href="https://github.com/adithyaashetty2007-a11y/image_orig"><img src="https://img.shields.io/badge/🛡️_ProofAnchor-In_Progress-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="ProofAnchor"/></a>
 <a href="https://github.com/adithyaashetty2007-a11y/new-gramrozgar"><img src="https://img.shields.io/badge/🌾_GramRozgar-View_Code-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="GramRozgar"/></a>
-<a href="https://github.com/adithyaashetty2007-a11y/college-agent"><img src="https://img.shields.io/badge/🎓_College_Agent-View_Code-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="College Agent"/></a>
 <br/>
+<a href="https://github.com/adithyaashetty2007-a11y/college-agent"><img src="https://img.shields.io/badge/🎓_College_Agent-View_Code-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="College Agent"/></a>
 <a href="https://github.com/adithyaashetty2007-a11y/LibraryManagementSystem"><img src="https://img.shields.io/badge/📚_Library_System-View_Code-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="Library Management System"/></a>
 <a href="https://github.com/adithyaashetty2007-a11y/Trace-nexora"><img src="https://img.shields.io/badge/🪐_Trace_Nexora-View_Code-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="Trace Nexora"/></a>
 
