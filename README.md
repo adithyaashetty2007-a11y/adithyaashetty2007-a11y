@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0f172a,45:312e81,100:0891b2&text=Adithya%20A%20Shetty&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=37&desc=CSE%20Undergrad%20'29%20%7C%20GDG%20SJEC%20Tech%20Team%20%7C%20IDEASPARK%20'26%20Winner&descSize=16&descAlignY=56&descColor=bae6fd" alt="Adithya A Shetty banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0f172a,45:312e81,100:0891b2&text=Adithya%20A%20Shetty&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=37&desc=CSE%20Undergrad%20'29%20%7C%20GDG%20SJEC%20Tech%20Team%20%7C%20Nucleus%20Member&descSize=16&descAlignY=56&descColor=bae6fd" alt="Adithya A Shetty banner"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&repeat=true&width=760&height=42&lines=GDG+on+Campus+SJEC+%E2%80%94+Technical+Team;IDEASPARK+2026+Winner+%40+SJEC+(Team+MORTAL);CSE+Undergrad+'29+%7C+Nucleus+SJEC+Member;Intermediate+Builder+%7C+Using+AI+Properly)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&repeat=true&width=760&height=42&lines=GDG+on+Campus+SJEC+%E2%80%94+Technical+Team;CSE+Undergrad+'29+%7C+Nucleus+SJEC+Member;C+%C2%B7+C%2B%2B+%C2%B7+Java+%C2%B7+Python+%C2%B7+HTML+%C2%B7+CSS;Intermediate+Builder+%7C+Using+AI+Properly)](https://git.io/typing-svg)
 
 <br/>
 
